@@ -7,7 +7,7 @@ This project uses data from the NASA Exoplanet Archive to find rocky exoplanets 
 
 ## Summary of findings
 
-This project identified 50 small planets in the habitable zones of their stars using data from the NASA Exoplanet Archive. Of the 50 planets, 41 orbit stars cooler than 4000 K. The candidate list was compared with a published catalog of rocky planets in the habitable zone by Bohl et al. (2026). The two lists generally agree. This project recovered 42 of the 45 planets in the Bohl et al. catalog. Of the 50 candidates in this project, 42 appear in that catalog. None of the 50 candidates orbit a target star of NASA's planned Habitable Worlds Observatory, as those targets are bright nearby stars similar to the Sun. Unsupervised clustering placed Earth in a cluster made up mostly of warm planets between the sizes of Earth and Neptune that orbit stars similar to the Sun. However, Earth was farther from the center of that cluster than 97 percent of its members. This result likely reflects detection bias, as small planets on yearlong orbits around stars similar to the Sun are difficult to detect. Consistency checks showed that the archive's composite parameters table sometimes combines values from different papers that disagree. For two planets, the stellar flux was recomputed from internally consistent values, and one of these planets moved into the habitable zone. Being in the habitable zone does not confirm that a planet has an atmosphere or liquid water.
+This project identified 50 small planets in the habitable zones of their stars using data from the NASA Exoplanet Archive. Of the 50 planets, 41 orbit stars cooler than 4000 K. The candidate list was compared with a published catalog of rocky planets in the habitable zone by Bohl et al. (2026). The two lists generally agree. This project recovered 42 of the 45 planets in the Bohl et al. catalog. Of the 50 candidates in this project, 42 appear in that catalog. None of the 50 candidates orbit a target star of NASA's planned Habitable Worlds Observatory, as those targets are bright nearby stars similar to the Sun. Unsupervised clustering placed Earth in a cluster made up mostly of warm planets between the sizes of Earth and Neptune that orbit stars similar to the Sun. However, Earth was farther from the center of that cluster than 97 percent of its members. This result likely reflects detection bias, as small planets on yearlong orbits around stars similar to the Sun are difficult to detect. Consistency checks showed that the archive's composite parameters table sometimes combines values from different papers that disagree. For two planets, the stellar flux was recomputed from internally consistent values, and one of these planets moved into the habitable zone. A Monte Carlo simulation that propagates the archive's error bars showed that 32 of the 50 candidates meet the criteria with a probability of at least 0.9, none falls below 0.5, and no planet outside the list reaches 0.5. Being in the habitable zone does not confirm that a planet has an atmosphere or liquid water.
 
 ## Results
 
@@ -32,6 +32,27 @@ This project identified 50 small planets in the habitable zones of their stars u
 
 **NASA Habitable Worlds Observatory (HWO) target stars (164 stars):** matching by HIP and TIC catalog numbers finds known planets around 29 HWO stars. Matching by star name alone finds only 8, because the same star often has several names. None of our 50 candidates orbits an HWO target star.
 
+**Measurement uncertainty (Monte Carlo, 10,000 draws per planet, fixed seed):** each planet near the cutoffs was simulated with split normal draws of its radius or mass, its star's temperature, and its flux or luminosity, then judged with the same rules. Full table: `outputs/candidate_probabilities.csv`.
+
+| Measure | Value |
+|---|---|
+| Planets simulated (inside a wide margin around the cutoffs) | 198 |
+| Planets lacking at least one error bar (conservative default used) | 18 (2 of them candidates) |
+| Robust candidates (probability of at least 0.9) | **32 of 50** |
+| Moderate candidates (0.5 to 0.9) | 18 |
+| Fragile candidates (under 0.5) | 0 |
+| Expected number of candidates that truly qualify (sum of probabilities) | 43.5 |
+| Planets outside the 50 with probability of at least 0.5 | 0 (closest: Kepler-1512 b, 0.46) |
+| Robust candidates if minimum masses get random orbit orientations | 26 (3 fragile) |
+
+| List | Planets | Precision vs Bohl et al. | Recall | Precision without new planets |
+|---|---|---|---|---|
+| Point estimate | 50 | 0.840 | 0.933 | 0.875 |
+| Probability of at least 0.1 | 78 | 0.564 | 0.978 | 0.587 |
+| Probability of at least 0.5 (identical to the point estimate) | 50 | 0.840 | 0.933 | 0.875 |
+| Probability of at least 0.9 | 32 | 0.875 | 0.622 | 0.933 |
+| Probability of at least 0.99 | 19 | 0.895 | 0.378 | 0.944 |
+
 **Earth Similarity Index (top 3):** TOI-700 d (0.926), TOI-700 e (0.910), and TRAPPIST-1 d (0.908). Every disagreement with Bohl et al. has a recorded reason in `outputs/comparison_table.csv`.
 
 ## Key figures
@@ -51,6 +72,10 @@ This project identified 50 small planets in the habitable zones of their stars u
 **KMeans clusters.** Four groups found without labels, with Earth marked.
 
 ![Clusters on radius vs energy received](figures/clusters_radius_vs_insolation.png)
+
+**How certain is each candidate?** Left: the probability that each candidate truly meets the rocky and habitable zone criteria given its error bars. Right: agreement with Bohl et al. (2026) for lists made at each probability threshold.
+
+![Candidate probabilities](figures/candidate_probabilities.png)
 
 ## How to run
 
@@ -74,12 +99,12 @@ jupyter nbconvert --to notebook --execute notebooks/exoplanet_habitability.ipynb
 
 | Folder | Contents |
 |---|---|
-| `notebooks/` | `exoplanet_habitability.ipynb`, the full analysis in six phases |
+| `notebooks/` | `exoplanet_habitability.ipynb`, the full analysis in seven phases |
 | `src/` | Tested helper code for downloads, physics, habitable zones, rocky labels, clustering, comparison, and plotting |
-| `tests/` | 57 pytest tests |
+| `tests/` | 81 pytest tests |
 | `data/raw/` | Dated, unmodified snapshots from the NASA Exoplanet Archive and Zenodo |
 | `data/processed/` | Cleaned tables and `flux_overrides.csv` (two corrected fluxes with sources and reasons) |
-| `outputs/` | `hz_candidates.csv` and `comparison_table.csv` |
+| `outputs/` | `hz_candidates.csv`, `comparison_table.csv`, and `candidate_probabilities.csv` |
 | `figures/` | All figures as PNG files |
 
 ## Method in brief
@@ -89,6 +114,7 @@ jupyter nbconvert --to notebook --execute notebooks/exoplanet_habitability.ipynb
 3. **Energy.** Flux is computed as luminosity divided by the square of the orbital distance and averaged over the orbit when the eccentricity was measured. Habitable zone boundaries follow Kopparapu et al. (2013, 2014) and Ramirez and Kaltenegger (2018). Stars outside the model's temperature range are flagged instead of extrapolated.
 4. **Cluster.** KMeans groups planets on radius, flux, orbital period (all in log form), and stellar temperature. Two similarity scores to Earth are computed, including the Earth Similarity Index.
 5. **Compare.** The candidate list is compared with the Kopparapu model, the HWO target stars, and Bohl et al. (2026), and each disagreement receives a reason.
+6. **Uncertainty.** A Monte Carlo step draws 10,000 samples per planet of the radius (or mass), the stellar temperature, and the flux or luminosity from the archive's error bars. Asymmetric errors use a split normal draw that keeps the reported value as the median. The flux is drawn from the published insolation errors where they exist, and otherwise from the luminosity and orbit size (flux equals luminosity divided by the orbit size squared). Each draw is judged with the same rocky cutoffs and habitable zone rule as before, and with every error bar set to zero the simulation returns exactly the 50 candidates. The error bars come from a second download (12 November 2026) and are used only where the central values match the 24 October snapshot exactly. A missing error bar gets a conservative default: the 90th percentile of the relative errors that other planets report for that quantity.
 
 ## Limitations
 
@@ -99,6 +125,9 @@ jupyter nbconvert --to notebook --execute notebooks/exoplanet_habitability.ipynb
 - The composite archive table can combine values from different papers that disagree. Two such cases were corrected, and others may remain.
 - Model choices move a few planets in or out. These include the habitable zone boundaries, the strict temperature range, and the rocky cutoffs. The 3D zone formula cited by Bohl et al. could not be reproduced from the published coefficients.
 - The clustering agrees with the published list, but this agreement is not independent confirmation. Flux and stellar temperature define the habitable zone and were also clustering features.
+- The probabilities cover measurement error only. They do not include uncertainty in the habitable zone model or the rocky cutoffs, which moves more planets than measurement error does.
+- The simulation treats each error bar as independent and as a split normal, which only approximates the real posterior distributions. Stellar luminosity and temperature are often derived together, so their errors may be correlated. The eccentricity is kept at its reported value.
+- 18 of the 50 candidates are judged by a minimum mass. The main run compares that minimum mass with the 5 Earth mass cutoff, as the rest of the project does. With random orbit orientations the true masses are larger, and the number of robust candidates falls from 32 to 26.
 
 ## How this was built
 
@@ -112,7 +141,7 @@ The code in this repository is released under the MIT License (see `LICENSE`). T
 
 This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.
 
-- NASA Exoplanet Archive: Christiansen, J. L., et al. (2025), *The Planetary Science Journal*, https://doi.org/10.3847/PSJ/ade3c2. Planetary Systems Composite Parameters table, https://doi.org/10.26133/NEA13, accessed 24 October 2026. The `ps` table and the HWO ExEP Precursor Science Stars table (`DI_STARS_EXEP`) were accessed through the TAP service on the same date.
+- NASA Exoplanet Archive: Christiansen, J. L., et al. (2025), *The Planetary Science Journal*, https://doi.org/10.3847/PSJ/ade3c2. Planetary Systems Composite Parameters table, https://doi.org/10.26133/NEA13, accessed 24 October 2026. The `ps` table and the HWO ExEP Precursor Science Stars table (`DI_STARS_EXEP`) were accessed through the TAP service on the same date. The error bars for the same table were downloaded on 12 November 2026 and matched to the 24 October values.
 - Bohl, A., Lawrence, L., Lowry, G., and Kaltenegger, L. (2026). CSV Files for "Probing the Limits of Habitability: A Catalog of Rocky Exoplanets in the Habitable Zone" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18134528. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The files `Table1_rocky_HZ_Gaia_NEA.csv` and `All_HZ_Gaia_NEA.csv` are stored unmodified in `data/raw/`, renamed with their download date.
 - Bohl, A., et al. (2026), *Monthly Notices of the Royal Astronomical Society*, https://doi.org/10.1093/mnras/stag028 (arXiv:2501.14054).
 

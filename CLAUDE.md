@@ -159,6 +159,7 @@ py -3.14 -m venv .venv-pandas2
 - Phase 4: visualize
 - Phase 5: KMeans clustering, PCA, similarity to Earth
 - Phase 6: compare with NASA research (Kopparapu, HWO stars, Bohl et al.)
+- Phase 7: measurement uncertainty (Monte Carlo probabilities, robust vs fragile candidates)
 - Final: notebook runs top to bottom, tests pass, CSVs in outputs/, figures/, README.md
 
 ## Comparison rules (Phase 6, user approved; code in `src/compare.py`)
@@ -168,4 +169,20 @@ py -3.14 -m venv .venv-pandas2
 - Precision/recall reported with and without `new_since_bohl`; `disagreement_reason` explains every mismatch.
 - Deliverables: `outputs/hz_candidates.csv`, `outputs/comparison_table.csv`.
 
-**Current phase:** Phase 6 complete with flux overrides (50 candidates; precision 0.84 / 0.875 without new planets, recall 0.933). Next: final deliverables (README, full notebook run, outputs check).
+## Uncertainty rules (Phase 7; code in `src/uncertainty.py`)
+- Error bars: `data/raw/pscomppars_errors_2026-11-12.csv` (pscomppars has none in the 24 Oct snapshot). Used only where all
+  central values (rade, bmasse, insol, orbsmax, teff, lum, rad, bmassprov) equal the 24 Oct snapshot; 84 planets changed
+  (none of the 50 candidates) and get defaults.
+- Split normal with the reported value as the median (each side half the time); positive quantities redrawn if <= 0.
+- 10,000 draws, seed 2026, per planet generator from (seed, crc32(name)). Same criteria as the point estimate: R <= 2.0 or
+  M <= 5, inside K14 optimistic at clamp(Teff) (equivalent to the strict rule plus the clamped extras).
+- Flux methods: overrides scale corrected flux by drawn L (GJ 682 b from R and Teff, Kepler-441 b from st_lum); measured
+  pl_insol with both errors; else S scaled by drawn L / a^2; else insolation with default error. Eccentricity factor fixed.
+- Missing errors: conservative default = 90th percentile relative error (measured radii / measured masses only for those);
+  alternative median tested (changes nothing). Zero error run must reproduce the 50 candidates exactly (asserted).
+- Screening margin: R <= 3.0 or M <= 10, flux between 0.5x outer and 2x inner edge (198 planets); threshold lists use every
+  evaluable planet. Robust >= 0.9, moderate 0.5 to 0.9, fragile < 0.5. Output `outputs/candidate_probabilities.csv`,
+  figure `figures/candidate_probabilities.png`. Random inclination for Msini is a sensitivity test only.
+
+**Current phase:** Phase 7 (measurement uncertainty) complete: 32 of 50 candidates robust, 0 fragile, 0 outside planets >= 0.5.
+Next: final deliverables (README, full notebook run, outputs check).

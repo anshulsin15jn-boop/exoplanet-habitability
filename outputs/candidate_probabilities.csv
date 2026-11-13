@@ -1,0 +1,199 @@
+pl_name,hostname,in_point_estimate,p_qualify,robustness,p_rocky,p_hz,p_qualify_median_defaults,p_qualify_random_inclination,rocky_path,rocky_label,mass_type,pl_rade,pl_bmasse,hz_flux,st_teff,flux_method,defaulted_errors,error_bars_matched,in_bohl_empirical,new_since_bohl
+GJ 1002 b,GJ 1002,True,1.0,robust,1.0,1.0,1.0,0.9767,mass only,possibly rocky,minimum,1.03,1.08,0.67,3024.0,insolation error bars,,True,True,False
+GJ 1061 d,GJ 1061,True,1.0,robust,1.0,1.0,1.0,1.0,mass only,possibly rocky,true,1.16,1.67,0.6004805767690767,2953.0,insolation error bars,,True,True,False
+GJ 3378 b,GJ 3378,True,1.0,robust,1.0,1.0,1.0,0.8852,mass only,possibly rocky,minimum,1.32,2.3,0.91,3340.0,insolation error bars,,True,False,True
+Kepler-1229 b,Kepler-1229,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,1.4,2.54,0.524,3784.0,insolation error bars,,True,True,False
+Kepler-62 e,Kepler-62,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,possibly rocky,,1.61,36.0,1.352,4925.0,insolation error bars,,True,True,False
+LHS 1140 b,LHS 1140,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,possibly rocky,,1.73,5.6,0.43,3096.0,insolation error bars,,True,True,False
+LP 890-9 c,LP 890-9,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,1.367,25.3,0.906,2850.0,insolation error bars,,True,True,False
+Proxima Cen b,Proxima Cen,True,1.0,robust,1.0,1.0,1.0,0.9781,mass only,possibly rocky,minimum,1.02,1.055,0.641,2900.0,insolation error bars,,True,True,False
+TOI-700 d,TOI-700,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,1.145,1.58,0.850750693313378,3459.0,insolation error bars,,True,True,False
+TRAPPIST-1 d,TRAPPIST-1,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,0.788,0.388,1.1150390587740144,2566.0,insolation error bars,,True,True,False
+TRAPPIST-1 e,TRAPPIST-1,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,0.92,0.692,0.6460084013938906,2566.0,insolation error bars,,True,True,False
+TRAPPIST-1 f,TRAPPIST-1,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,1.045,1.039,0.3730189134522997,2566.0,insolation error bars,,True,True,False
+TRAPPIST-1 g,TRAPPIST-1,True,1.0,robust,1.0,1.0,1.0,1.0,measured radius,rocky,,1.129,1.321,0.25200054512816883,2566.0,insolation error bars,,True,True,False
+Teegarden's Star b,Teegarden's Star,True,1.0,robust,1.0,1.0,1.0,0.9693,mass only,possibly rocky,minimum,1.05,1.16,1.0804863282962316,3034.0,insolation error bars,,True,False,False
+Teegarden's Star c,Teegarden's Star,True,1.0,robust,1.0,1.0,1.0,0.9751,mass only,possibly rocky,minimum,1.02,1.05,0.3502803364486281,3034.0,insolation error bars,,True,True,False
+Wolf 1069 b,Wolf 1069,True,1.0,robust,1.0,1.0,1.0,0.9679,mass only,possibly rocky,minimum,1.08,1.26,0.652,3158.0,insolation error bars,,True,True,False
+L 98-59 f,L 98-59,True,0.9998,robust,1.0,0.9998,0.9998,0.8296,mass only,possibly rocky,minimum,1.48,2.8,1.1010663485881909,3415.0,insolation error bars,,True,True,False
+GJ 1002 c,GJ 1002,True,0.9991,robust,1.0,0.9991,0.9991,0.963,mass only,possibly rocky,minimum,1.1,1.36,0.257,3024.0,insolation error bars,,True,True,False
+Kepler-1544 b,Kepler-1544,True,0.9919,robust,0.9919,1.0,0.9919,0.9919,measured radius,possibly rocky,,1.78,3.82,0.833,4886.0,insolation error bars,,True,True,False
+TOI-715 b,TOI-715,True,0.9899,robust,1.0,0.9899,0.9899,0.9899,measured radius,rocky,,1.55,3.02,0.67,3075.0,insolation error bars,,True,True,False
+Gl 725 B c,Gl 725 B,True,0.9898,robust,0.9898,1.0,0.9898,0.7042,mass only,possibly rocky,minimum,1.66,3.4,0.4742,3379.0,luminosity and orbit,,True,False,True
+Kepler-1652 b,Kepler-1652,True,0.987,robust,0.9871,0.9999,0.987,0.987,measured radius,rocky,,1.6,3.19,0.81,3638.0,insolation error bars,,True,True,False
+Ross 508 b,Ross 508,True,0.9714,robust,0.9714,1.0,0.9714,0.5662,mass only,possibly rocky,minimum,1.83,4.0,1.3203656533029684,3071.0,luminosity and orbit,,True,True,False
+Kepler-1410 b,Kepler-1410,True,0.9676,robust,0.9676,1.0,0.9676,0.9676,measured radius,possibly rocky,,1.78,3.82,1.06,4092.0,insolation error bars,,True,True,False
+Kepler-1649 c,Kepler-1649,True,0.9665,robust,1.0,0.9665,0.9665,0.9665,measured radius,rocky,,1.06,1.2,0.75,3240.0,insolation error bars,,True,True,False
+TOI-700 e,TOI-700,True,0.9523,robust,1.0,0.9523,0.9523,0.9523,measured radius,rocky,,0.919,0.718,1.272216222684725,3459.0,insolation error bars,,True,True,False
+GJ 667 C f,GJ 667 C,True,0.9493,robust,0.9496,0.9997,0.9493,0.7578,mass only,possibly rocky,minimum,1.45,2.7,0.563553656230803,3350.0,luminosity and orbit,,True,True,False
+Kepler-452 b,Kepler-452,True,0.9339,robust,0.9433,0.9896,0.9339,0.9339,measured radius,possibly rocky,,1.63,3.29,1.1,5757.0,insolation error bars,,True,True,False
+Kepler-283 c,Kepler-283,True,0.9324,robust,0.9324,1.0,0.9324,0.9324,measured radius,possibly rocky,,1.82,3.97,0.949,4351.0,insolation error bars,,True,False,False
+Kepler-62 f,Kepler-62,True,0.9266,robust,1.0,0.9266,1.0,0.9266,measured radius,rocky,,1.41,35.0,0.5,4925.0,insolation error bars,insolation,True,True,False
+GJ 251 c,GJ 251,True,0.9232,robust,0.9239,0.9993,0.9232,0.5778,mass only,possibly rocky,minimum,1.8,3.88,0.404,3342.0,insolation error bars,,True,True,False
+K2-72 e,K2-72,True,0.9223,robust,1.0,0.9223,0.9223,0.9223,measured radius,rocky,,1.29,2.21,1.2073265559464814,3360.47,insolation error bars,,True,True,False
+GJ 667 C e,GJ 667 C,True,0.8933,moderate,0.9238,0.9667,0.8933,0.7026,mass only,possibly rocky,minimum,1.45,2.7,0.30226045813804614,3350.0,luminosity and orbit,,True,True,False
+Kepler-442 b,Kepler-442,True,0.8873,moderate,1.0,0.8873,0.8873,0.8873,measured radius,rocky,,1.34,2.36,0.66,4402.0,insolation error bars,,True,True,False
+TOI-2094 b,TOI-2094,True,0.8427,moderate,0.8447,0.9971,0.8427,0.8427,measured radius,possibly rocky,,1.9,4.27,0.98,3435.0,insolation error bars,,True,False,False
+GJ 667 C c,GJ 667 C,True,0.7785,moderate,0.7892,0.9863,0.7785,0.5268,mass only,possibly rocky,minimum,1.77,3.8,0.8775755326615541,3350.0,luminosity and orbit,,True,True,False
+Kepler-296 f,Kepler-296,True,0.7303,moderate,0.7303,1.0,0.7303,0.7303,measured radius,possibly rocky,,1.8,3.89,0.62,3740.0,insolation error bars,,True,True,False
+Ross 128 b,Ross 128,True,0.7076,moderate,1.0,0.7076,0.7076,0.6797,mass only,possibly rocky,minimum,1.11,1.4,1.3893794038053757,3192.0,luminosity and orbit,,True,False,False
+Kepler-186 f,Kepler-186,True,0.693,moderate,1.0,0.693,0.693,0.693,measured radius,rocky,,1.17,1.71,0.3,3755.0,insolation error bars,,True,True,False
+TOI-1266 d,TOI-1266,True,0.6739,moderate,0.8973,0.7498,0.6739,0.6739,mass only,possibly rocky,true,1.74,3.68,1.3,3563.0,insolation error bars,,True,True,False
+K2-3 d,K2-3,True,0.6718,moderate,1.0,0.6718,0.6718,0.6718,measured radius,rocky,,1.458,2.2,1.4459996078856283,3844.0,insolation error bars,,True,True,False
+GJ 1061 c,GJ 1061,True,0.6544,moderate,1.0,0.6544,0.6544,0.6544,mass only,possibly rocky,true,1.19,1.81,1.4002800840280096,2953.0,insolation error bars,,True,True,False
+Kepler-296 e,Kepler-296,True,0.626,moderate,0.958,0.6517,0.626,0.626,measured radius,rocky,,1.53,2.96,1.41,3740.0,insolation error bars,,True,True,False
+K2-288 B b,K2-288 B,True,0.6246,moderate,0.6383,0.9803,0.6246,0.6246,measured radius,possibly rocky,,1.9,4.27,0.4368,3341.0,luminosity and orbit,,True,True,False
+GJ 273 b,GJ 273,True,0.5992,moderate,1.0,0.5992,0.5992,0.4846,mass only,possibly rocky,minimum,1.51,2.89,1.065340084174765,3382.0,luminosity and orbit,,True,True,False
+Kepler-441 b,Kepler-441,True,0.5671,moderate,0.949,0.5989,0.5671,0.5671,measured radius,possibly rocky,,1.64,3.33,0.2747,4340.0,"override, L from st_lum",,True,True,False
+Wolf 1061 c,Wolf 1061,True,0.5577,moderate,0.9998,0.5577,0.5577,0.4019,mass only,possibly rocky,minimum,1.66,3.41,1.307937102275355,3342.0,luminosity and orbit,,True,True,False
+GJ 682 b,GJ 682,True,0.5444,moderate,0.5445,0.9997,0.5445,0.398,mass only,possibly rocky,minimum,1.93,4.4,0.931385216706901,3028.0,"override, L from R and Teff",teff,True,True,False
+Kepler-438 b,Kepler-438,True,0.5167,moderate,1.0,0.5167,0.5167,0.5167,measured radius,rocky,,1.12,1.46,1.4,3748.0,insolation error bars,,True,False,False
+Kepler-440 b,Kepler-440,True,0.5134,moderate,0.7229,0.7138,0.5134,0.5134,measured radius,possibly rocky,,1.86,4.12,1.2,4134.0,insolation error bars,,True,False,False
+Kepler-1512 b,Kepler-1512,False,0.4565,fragile,1.0,0.4565,0.4565,0.4565,measured radius,rocky,,1.18,1.76,1.6,4372.0,insolation error bars,,True,False,False
+TOI-7166 b,TOI-7166,False,0.4155,fragile,0.4155,1.0,0.4155,0.4155,measured radius,not rocky,,2.01,4.7,1.07,3099.0,insolation error bars,,True,False,False
+55 Cnc B c,55 Cnc B,False,0.4095,fragile,0.4127,0.9924,0.4095,0.223,mass only,not rocky,minimum,2.16,5.3,0.4613,3286.0,luminosity and orbit,,True,False,False
+GJ 433 d,GJ 433,False,0.3959,fragile,0.3959,1.0,0.3959,0.1756,mass only,not rocky,minimum,2.14,5.223,0.6327521464732029,3461.0,luminosity and orbit,log_lum,True,False,False
+GJ 3323 c,GJ 3323,False,0.3899,fragile,1.0,0.3899,0.3899,0.3438,mass only,possibly rocky,minimum,1.32,2.31,0.1725110602385952,3159.0,luminosity and orbit,,True,False,False
+GJ 514 b,GJ 514,False,0.3715,fragile,0.4162,0.8943,0.3715,0.1679,mass only,not rocky,minimum,2.13,5.2,0.31353980613527843,3728.0,insolation error bars,,True,False,False
+Kepler-1701 b,Kepler-1701,False,0.3411,fragile,0.3412,0.9993,0.101,0.3411,measured radius,not rocky,,2.22186207,5.57,1.3,5146.0,insolation error bars,radius,True,False,False
+GJ 180 c,GJ 180,False,0.3162,fragile,0.3272,0.9619,0.3216,0.2319,mass only,not rocky,minimum,2.41,6.4,0.7843832111138058,3371.0,luminosity and orbit,"log_lum, teff",True,False,False
+Kepler-1606 b,Kepler-1606,False,0.3143,fragile,0.3143,1.0,0.3143,0.3143,measured radius,not rocky,,2.07,4.94,1.29,5422.0,insolation error bars,,True,True,False
+Kepler-1126 c,Kepler-1126,False,0.2994,fragile,0.9991,0.2997,0.2994,0.2994,measured radius,rocky,,1.45,2.7,2.06,5678.0,insolation error bars,,True,False,False
+TOI-6002 b,TOI-6002,False,0.2765,fragile,0.9468,0.2907,0.2765,0.2765,measured radius,possibly rocky,,1.65,3.36,1.7015513577373744,3229.0,insolation error bars,,True,False,False
+HN Lib b,HN Lib,False,0.2692,fragile,0.2692,1.0,0.2692,0.0976,mass only,not rocky,minimum,2.2,5.46,0.5045769968791786,3347.0,insolation error bars,,True,False,False
+Kepler-1653 b,Kepler-1653,False,0.2279,fragile,0.228,0.9996,0.2279,0.2279,measured radius,not rocky,,2.17,5.35,0.98,4807.0,insolation error bars,,True,False,False
+tau Cet f,tau Cet,False,0.219,fragile,0.8392,0.2594,0.219,0.1402,mass only,possibly rocky,minimum,1.81,3.93,0.2818308224440232,5310.0,luminosity and orbit,,True,False,False
+GJ 887 d,GJ 887,False,0.2154,fragile,0.2154,1.0,0.2154,0.104,mass only,not rocky,minimum,2.34,6.1,0.81,3688.0,insolation error bars,,True,False,True
+GJ 3323 b,GJ 3323,False,0.211,fragile,1.0,0.211,0.211,0.1931,mass only,possibly rocky,minimum,1.23,2.02,2.651073616645575,3159.0,luminosity and orbit,,True,True,False
+HD 40307 g,HD 40307,False,0.2082,fragile,0.2082,1.0,0.2082,0.1273,mass only,not rocky,minimum,2.56,7.1,0.6664391248326909,4956.0,luminosity and orbit,,True,False,False
+K2-155 d,K2-155,False,0.2029,fragile,0.5579,0.3644,0.2029,0.2029,measured radius,possibly rocky,,1.9,4.27,1.67,4258.0,insolation error bars,,True,False,False
+Kepler-22 b,Kepler-22,False,0.1983,fragile,0.1983,1.0,0.1983,0.1983,measured radius,not rocky,,2.1,9.1,1.013,5596.0,insolation error bars,,True,False,False
+GJ 625 b,GJ 625,False,0.1961,fragile,1.0,0.1961,0.1961,0.1584,mass only,possibly rocky,minimum,1.49,2.82,2.0964908341120934,3499.0,luminosity and orbit,,True,False,False
+Kepler-235 e,Kepler-235,False,0.1903,fragile,0.2228,0.8566,0.1903,0.1903,measured radius,not rocky,,2.22,5.56,1.33,4255.0,insolation error bars,,True,False,False
+K2-9 b,K2-9,False,0.1863,fragile,0.3907,0.4679,0.1863,0.1863,measured radius,not rocky,,2.25,5.69,1.36,3390.0,insolation error bars,,True,False,False
+GJ 357 d,GJ 357,False,0.1274,fragile,0.1274,1.0,0.1274,0.0497,mass only,not rocky,minimum,2.34,6.1,0.38,3505.0,insolation error bars,,True,False,False
+Kepler-1840 b,Kepler-1840,False,0.1247,fragile,0.1249,0.9989,0.0002,0.1247,measured radius,not rocky,,2.77771129,8.13,1.3,4898.0,insolation error bars,radius,True,False,False
+Kepler-439 b,Kepler-439,False,0.1208,fragile,0.2946,0.4164,0.1208,0.1208,measured radius,not rocky,,2.24,5.65,1.83,5431.0,insolation error bars,,True,False,False
+GJ 3998 d,GJ 3998,False,0.1118,fragile,0.1334,0.8435,0.1118,0.0438,mass only,not rocky,minimum,2.34,6.07,1.2,3726.0,insolation error bars,,True,False,False
+Kepler-1690 b,Kepler-1690,False,0.1117,fragile,0.1235,0.9127,0.0002,0.1117,measured radius,not rocky,,2.81109223,8.3,1.2,5404.0,insolation error bars,radius,True,False,False
+K2-133 e,K2-133,False,0.0993,fragile,0.9742,0.1018,0.0993,0.0993,measured radius,possibly rocky,,1.73,3.64,1.8,3655.0,insolation error bars,,True,False,False
+Kepler-1582 b,Kepler-1582,False,0.0926,fragile,0.9985,0.0929,0.0,0.0926,measured radius,rocky,,1.49,2.83,2.5,3208.0,insolation error bars,insolation,True,False,False
+Kepler-705 b,Kepler-705,False,0.0862,fragile,0.0862,1.0,0.0862,0.0862,measured radius,not rocky,,2.11,5.1,0.729,3722.0,insolation error bars,,True,False,False
+Kepler-1455 b,Kepler-1455,False,0.0806,fragile,0.1608,0.4777,0.0806,0.0806,measured radius,not rocky,,2.16,5.31,1.533,4075.0,insolation error bars,,True,False,False
+HD 20794 f,HD 20794,False,0.0793,fragile,0.0793,1.0,0.0793,0.0247,mass only,not rocky,minimum,2.28,5.82,0.41947146920812606,5368.0,luminosity and orbit,,True,False,False
+TOI-904 c,TOI-904,False,0.0792,fragile,0.0811,0.9762,0.0792,0.0792,measured radius,not rocky,,2.167,5.34,0.5449,3770.2,luminosity and orbit,,True,False,False
+TOI-5713 b,TOI-5713,False,0.0764,fragile,0.907,0.0836,0.0764,0.0764,measured radius,possibly rocky,,1.77,3.78,2.3233034502409553,3225.0,insolation error bars,,True,False,False
+Kepler-1881 b,Kepler-1881,False,0.0757,fragile,0.0985,0.777,0.0,0.0757,measured radius,not rocky,,2.98104391,9.17,1.5,5135.0,insolation error bars,radius,True,False,False
+Kepler-174 d,Kepler-174,False,0.0697,fragile,0.0697,1.0,0.0697,0.0697,measured radius,not rocky,,2.19,5.43,0.53,4880.0,insolation error bars,,True,False,False
+Kepler-443 b,Kepler-443,False,0.0649,fragile,0.0677,0.9503,0.0649,0.0649,measured radius,not rocky,,2.33,6.04,0.86,4723.0,insolation error bars,,True,False,False
+K2-286 b,K2-286,False,0.0642,fragile,0.3143,0.2124,0.0642,0.0642,measured radius,not rocky,,2.1,5.06,2.8792,3926.0,luminosity and orbit,,True,False,False
+Kepler-311 d,Kepler-311,False,0.0606,fragile,0.4336,0.1448,0.0606,0.0606,measured radius,not rocky,,2.05,4.86,2.71,5903.0,insolation error bars,,True,False,False
+TOI-1452 b,TOI-1452,False,0.0564,fragile,1.0,0.0564,0.0564,0.0564,measured radius,possibly rocky,,1.672,4.82,1.8,3185.0,insolation error bars,,True,False,False
+Gliese 12 b,Gliese 12,False,0.0562,fragile,1.0,0.0562,0.0562,0.0562,measured radius,rocky,,0.93,0.95,1.6687734279464166,3328.0,insolation error bars,,True,False,False
+Kepler-437 b,Kepler-437,False,0.0504,fragile,0.2077,0.2421,0.0504,0.0504,measured radius,not rocky,,2.14,5.22,2.15,4551.0,insolation error bars,,True,False,False
+Kepler-155 c,Kepler-155,False,0.049,fragile,0.0567,0.8633,0.049,0.049,measured radius,not rocky,,2.24,5.65,1.28,4508.0,insolation error bars,,True,False,False
+K2-18 b,K2-18,False,0.0441,fragile,0.0441,1.0,0.0441,0.0441,measured radius,not rocky,,2.37,8.92,1.0257238297904558,3457.0,insolation error bars,,True,False,False
+TOI-2257 b,TOI-2257,False,0.0405,fragile,0.0405,0.9986,0.0405,0.0405,measured radius,not rocky,,2.194,5.45,0.7719481920606476,3430.0,luminosity and orbit,,True,False,False
+HIP 38594 b,HIP 38594,False,0.0338,fragile,0.0338,1.0,0.0338,0.0146,mass only,not rocky,minimum,2.77,8.1,1.3411212777136907,4086.3,luminosity and orbit,,True,False,False
+Gliese 48 b,Gliese 48,False,0.0287,fragile,0.0287,1.0,0.0287,0.0122,mass only,not rocky,minimum,2.77,8.11,0.89,3450.0,luminosity and orbit,,True,False,True
+Kepler-138 e,Kepler-138,False,0.0284,fragile,1.0,0.0284,0.0284,0.0284,mass only,possibly rocky,true,0.797,0.43,1.740953721012603,3841.0,insolation error bars,,True,False,False
+TOI-2095 c,TOI-2095,False,0.0247,fragile,1.0,0.0247,0.0247,0.0247,measured radius,rocky,,1.33,7.4,1.84,3759.0,insolation error bars,,True,False,False
+GJ 163 c,GJ 163,False,0.0214,fragile,0.0214,0.9998,0.0214,0.0054,mass only,not rocky,minimum,2.5,6.8,1.2518497955634706,3500.0,luminosity and orbit,,True,False,False
+Kepler-1052 c,Kepler-1052,False,0.0206,fragile,0.0552,0.3602,0.0206,0.0206,measured radius,not rocky,,2.3,5.9,1.96,5818.0,insolation error bars,,True,False,False
+Kepler-61 b,Kepler-61,False,0.0185,fragile,0.1272,0.1493,0.0185,0.0185,measured radius,not rocky,,2.15,5.27,1.69,4017.0,insolation error bars,,True,False,False
+TOI-4336 A b,TOI-4336 A,False,0.0158,fragile,0.0446,0.3839,0.0158,0.0158,measured radius,not rocky,,2.137,3.33,1.53,3307.0,insolation error bars,,True,False,False
+Kepler-725 c,Kepler-725,False,0.0141,fragile,0.0196,0.7467,0.0141,0.0141,mass only,not rocky,true,3.08,9.7,1.5556477448201966,5395.0,insolation error bars,,True,False,False
+Kepler-1630 b,Kepler-1630,False,0.0136,fragile,0.0283,0.4846,0.0136,0.0136,measured radius,not rocky,,2.19,5.43,0.26,4736.0,insolation error bars,,True,False,False
+Kepler-1058 b,Kepler-1058,False,0.0127,fragile,0.0127,0.9916,0.0127,0.0127,measured radius,not rocky,,2.72,7.85,0.77,4644.0,insolation error bars,,True,False,False
+Kepler-395 c,Kepler-395,False,0.0113,fragile,1.0,0.0113,0.0113,0.0113,measured radius,rocky,,1.32,2.3,2.11,4262.0,insolation error bars,,True,False,False
+Kepler-196 d,Kepler-196,False,0.0108,fragile,0.1624,0.0701,0.0,0.0108,measured radius,not rocky,,2.66065673,7.56,1.8,5132.0,insolation error bars,radius,True,False,False
+Kepler-1090 b,Kepler-1090,False,0.0099,fragile,0.0696,0.1292,0.0099,0.0099,measured radius,not rocky,,2.25,5.69,1.825,5321.0,insolation error bars,,True,False,False
+K2-72 c,K2-72,False,0.0096,fragile,1.0,0.0096,0.0096,0.0096,measured radius,rocky,,1.16,1.65,2.213432019235216,3360.47,insolation error bars,,True,False,False
+GJ 180 b,GJ 180,False,0.0073,fragile,0.0158,0.4334,0.0056,0.0014,mass only,not rocky,minimum,2.43,6.49,1.539676840570647,3371.0,luminosity and orbit,"log_lum, teff",True,False,False
+K2-125 b,K2-125,False,0.0065,fragile,0.1562,0.0442,0.0065,0.0065,measured radius,not rocky,,2.18,5.39,2.00643088476282,3654.47,insolation error bars,,True,False,False
+GJ 3293 d,GJ 3293,False,0.0053,fragile,0.0053,1.0,0.0053,0.0019,mass only,not rocky,minimum,2.67,7.6,0.5942944359687179,3466.0,luminosity and orbit,,True,False,False
+Kepler-1700 b,Kepler-1700,False,0.0042,fragile,0.1142,0.0331,0.0,0.0042,measured radius,not rocky,,2.90129941,8.76,2.2,6031.0,insolation error bars,radius,True,False,False
+LHS 1903 e,LHS 1903,False,0.0042,fragile,1.0,0.0042,0.0042,0.0042,measured radius,possibly rocky,,1.732,5.79,2.0502009295371244,3664.0,insolation error bars,,True,False,True
+TOI-1752 c,TOI-1752,False,0.0038,fragile,0.0199,0.1834,0.0038,0.0038,measured radius,not rocky,,2.29,5.86,1.6973,3762.0,luminosity and orbit,,True,False,False
+Kepler-1341 b,Kepler-1341,False,0.0035,fragile,0.0035,1.0,0.0035,0.0035,measured radius,not rocky,,2.99,9.22,1.141,4662.0,insolation error bars,,True,False,False
+Kepler-289 e,Kepler-289,False,0.0034,fragile,0.0054,0.6315,0.0034,0.0034,measured radius,not rocky,,2.94,17.4,1.58,5990.0,insolation error bars,,True,False,False
+Kepler-1858 b,Kepler-1858,False,0.0028,fragile,0.2363,0.0113,0.0,0.0028,measured radius,not rocky,,2.42168247,6.44,2.79,4939.0,insolation error bars,radius,True,False,False
+Kapteyn c,Kapteyn,False,0.0027,fragile,0.0216,0.1102,0.0027,0.0008,mass only,not rocky,minimum,2.54,7.0,0.17118948237719098,3550.0,luminosity and orbit,,True,False,False
+HD 216520 c,HD 216520,False,0.0026,fragile,0.0026,1.0,0.0026,0.0011,mass only,not rocky,minimum,3.03,9.44,1.2761213914046927,5103.0,luminosity and orbit,,True,False,False
+Kepler-1549 b,Kepler-1549,False,0.0024,fragile,0.0024,1.0,0.0024,0.0024,measured radius,not rocky,,2.57,7.13,1.184,5324.0,insolation error bars,,True,False,False
+K2-152 b,K2-152,False,0.0018,fragile,0.1094,0.0245,0.0018,0.0018,measured radius,not rocky,,2.29,5.86,2.9,4044.0,insolation error bars,,True,False,False
+K2-323 b,K2-323,False,0.0013,fragile,0.1835,0.0096,0.0013,0.0013,measured radius,not rocky,,2.1,5.06,2.8163,3710.0,luminosity and orbit,,True,False,False
+G 261-6 b,G 261-6,False,0.0009,fragile,1.0,0.0009,0.0009,0.0009,mass only,possibly rocky,minimum,1.1,1.37,1.8,2907.0,insolation error bars,,True,False,False
+Kepler-1362 b,Kepler-1362,False,0.0009,fragile,0.0009,1.0,0.0009,0.0009,measured radius,not rocky,,2.6,7.27,1.011,4857.0,insolation error bars,,True,False,False
+GJ 3929 c,GJ 3929,False,0.0007,fragile,0.2329,0.003,0.0007,0.0007,mass only,not rocky,minimum,2.26,5.71,1.68,3384.0,insolation error bars,,True,False,False
+Kepler-26 e,Kepler-26,False,0.0006,fragile,0.0039,0.1244,0.0006,0.0006,measured radius,not rocky,,2.41,6.39,1.753,4486.0,insolation error bars,,True,False,False
+Kepler-896 b,Kepler-896,False,0.0006,fragile,0.003,0.2489,0.0006,0.0006,measured radius,not rocky,,2.53,6.94,1.99,5262.0,insolation error bars,,True,False,False
+GJ 536 c,GJ 536,False,0.0005,fragile,0.1004,0.003,0.0005,0.0002,mass only,not rocky,minimum,2.3,5.89,1.692,3641.0,insolation error bars,,True,False,False
+Kepler-296 d,Kepler-296,False,0.0004,fragile,0.3987,0.0013,0.0004,0.0004,measured radius,not rocky,,2.09,5.02,2.9,3740.0,insolation error bars,,True,False,False
+Kepler-1554 b,Kepler-1554,False,0.0003,fragile,0.0003,1.0,0.0003,0.0003,measured radius,not rocky,,2.9,8.75,1.014,5297.0,insolation error bars,,True,False,False
+Kepler-351 d,Kepler-351,False,0.0003,fragile,0.0089,0.0391,0.0003,0.0003,measured radius,not rocky,,2.72,7.85,1.989,5225.0,insolation error bars,,True,False,False
+Kepler-436 b,Kepler-436,False,0.0003,fragile,0.0017,0.414,0.0003,0.0003,measured radius,not rocky,,2.73,7.9,1.69,4651.0,insolation error bars,,True,False,False
+Kepler-737 b,Kepler-737,False,0.0003,fragile,0.6377,0.0006,0.0003,0.0003,measured radius,possibly rocky,,1.96,4.5,2.297,3813.0,insolation error bars,,True,False,False
+GJ 887 c,GJ 887,False,0.0002,fragile,0.0478,0.0051,0.0002,0.0001,mass only,not rocky,minimum,2.43,6.5,2.536927356449929,3688.0,insolation error bars,,True,False,False
+Kepler-298 d,Kepler-298,False,0.0002,fragile,0.0068,0.008,0.0002,0.0002,measured radius,not rocky,,2.5,6.8,1.715,4465.0,insolation error bars,,True,False,False
+Proxima Cen d,Proxima Cen,False,0.0002,fragile,1.0,0.0002,0.0002,0.0002,mass only,possibly rocky,minimum,0.692,0.26,1.814,2900.0,insolation error bars,,True,False,False
+GJ 1132 c,GJ 1132,False,0.0001,fragile,1.0,0.0001,0.0001,0.0,mass only,possibly rocky,minimum,1.52,2.91,2.1053,3090.0,luminosity and orbit,,True,False,False
+GJ 180 d,GJ 180,False,0.0001,fragile,0.0093,0.0156,0.0,0.0,mass only,not rocky,minimum,2.66,7.56,0.13755470704276374,3371.0,luminosity and orbit,"log_lum, teff",True,False,False
+GJ 414 A b,GJ 414 A,False,0.0001,fragile,0.2209,0.0004,0.0001,0.0001,measured radius,not rocky,,2.63,7.6,2.4672223387780674,4120.0,luminosity and orbit,,True,False,False
+Kepler-1538 b,Kepler-1538,False,0.0001,fragile,0.0038,0.0795,0.0001,0.0001,measured radius,not rocky,,2.82,8.35,1.989,5837.0,insolation error bars,,True,False,False
+Kepler-1816 b,Kepler-1816,False,0.0001,fragile,0.5223,0.0004,0.0001,0.0001,measured radius,possibly rocky,,1.9679397,4.53,2.0,5051.0,insolation error bars,radius,True,False,False
+Barnard e,Barnard's star,False,0.0,fragile,1.0,0.0,0.0,0.0,mass only,possibly rocky,minimum,0.637,0.193,2.447558830910757,3195.0,luminosity and orbit,,True,False,False
+EPIC 212737443 c,EPIC 212737443,False,0.0,fragile,0.0,0.0376,0.0,0.0,measured radius,not rocky,,2.69,7.7,2.3120121309694723,4684.0,luminosity and orbit,log_lum,True,False,False
+GJ 229 A c,GJ 229,False,0.0,fragile,0.0,0.3285,0.0,0.0,mass only,not rocky,minimum,2.87,8.58136699,0.20405863918333808,3564.0,luminosity and orbit,"log_lum, teff",True,False,False
+GJ 251 b,GJ 251,False,0.0,fragile,0.9993,0.0,0.0,0.0,mass only,possibly rocky,minimum,1.79,3.85,2.37,3342.0,insolation error bars,,True,False,False
+GJ 3473 c,GJ 3473,False,0.0,fragile,0.0024,0.001,0.0,0.0,mass only,not rocky,minimum,2.63,7.41,1.95,3347.0,insolation error bars,,True,False,False
+GJ 3988 b,GJ 3988,False,0.0,fragile,0.999,0.0,0.0,0.0,mass only,possibly rocky,minimum,1.74,3.69,2.45,3273.0,insolation error bars,,True,False,False
+GJ 581 c,GJ 581,False,0.0,fragile,0.0591,0.0,0.0,0.0,mass only,not rocky,true,2.5,6.81,2.3997289759341007,3500.0,luminosity and orbit,,True,False,False
+GJ 676 A e,GJ 676 A,False,0.0,fragile,0.0041,0.0,0.0,0.0,mass only,not rocky,minimum,2.47,6.67439655,2.800338551908787,3734.0,luminosity and orbit,,True,False,False
+HD 20794 e,HD 20794,False,0.0,fragile,0.5934,0.0,0.0,0.0,mass only,possibly rocky,minimum,2.03,4.77,2.7703512882861605,5401.0,luminosity and orbit,,True,False,False
+K2-123 b,K2-123,False,0.0,fragile,0.0,0.0004,0.0,0.0,measured radius,not rocky,,2.76,8.05,2.905234136415621,4035.0,insolation error bars,,True,False,False
+K2-264 c,K2-264,False,0.0,fragile,0.0003,0.0,0.0,0.0,measured radius,not rocky,,2.668,7.6,2.5922,3660.0,luminosity and orbit,,True,False,False
+Kepler-1020 b,Kepler-1020,False,0.0,fragile,0.001,0.0,0.0,0.0,measured radius,not rocky,,2.28,5.82,2.339,5227.0,insolation error bars,,True,False,False
+Kepler-1040 b,Kepler-1040,False,0.0,fragile,0.214,0.0,0.0,0.0,measured radius,not rocky,,2.08,4.98,2.121,5694.0,insolation error bars,,True,False,False
+Kepler-1086 c,Kepler-1086,False,0.0,fragile,0.0,1.0,0.0,0.0,measured radius,not rocky,,2.94,8.96,0.519,4350.0,insolation error bars,,True,False,False
+Kepler-1333 b,Kepler-1333,False,0.0,fragile,0.0006,0.0,0.0,0.0,measured radius,not rocky,,2.81,8.3,3.298,5628.0,insolation error bars,,True,False,False
+Kepler-1359 b,Kepler-1359,False,0.0,fragile,0.0045,0.0,0.0,0.0,measured radius,not rocky,,2.83,8.4,2.451,4709.0,insolation error bars,,True,False,False
+Kepler-1389 b,Kepler-1389,False,0.0,fragile,1.0,0.0,0.0,0.0,measured radius,possibly rocky,,1.77,3.78,1.871,5078.0,insolation error bars,,True,False,False
+Kepler-1450 b,Kepler-1450,False,0.0,fragile,0.9852,0.0,0.0,0.0,measured radius,possibly rocky,,1.71,3.57,3.078,4524.0,insolation error bars,,True,False,False
+Kepler-152 c,Kepler-152,False,0.0,fragile,0.0075,0.0,0.0,0.0,measured radius,not rocky,,2.39,6.3,2.57,5088.0,insolation error bars,,True,False,False
+Kepler-1539 b,Kepler-1539,False,0.0,fragile,0.0,0.8193,0.0,0.0,measured radius,not rocky,,2.7,7.75,1.572,5176.0,insolation error bars,,True,False,False
+Kepler-1540 b,Kepler-1540,False,0.0,fragile,0.0,1.0,0.0,0.0,measured radius,not rocky,,2.49,6.76,0.849,4540.0,insolation error bars,,True,False,False
+Kepler-1545 b,Kepler-1545,False,0.0,fragile,0.0,1.0,0.0,0.0,measured radius,not rocky,,2.7,7.75,1.408,5201.0,insolation error bars,,True,False,False
+Kepler-1548 b,Kepler-1548,False,0.0,fragile,0.0009,0.0461,0.0,0.0,measured radius,not rocky,,2.64,7.46,1.933,5706.0,insolation error bars,,True,False,False
+Kepler-1552 b,Kepler-1552,False,0.0,fragile,0.0,0.0101,0.0,0.0,measured radius,not rocky,,2.47,6.66,1.854,5202.0,insolation error bars,,True,False,False
+Kepler-1567 b,Kepler-1567,False,0.0,fragile,0.0003,0.0,0.0,0.0,measured radius,not rocky,,2.73,7.9,2.723,5655.0,insolation error bars,,True,False,False
+Kepler-1638 b,Kepler-1638,False,0.0,fragile,0.6482,0.0,0.0,0.0,measured radius,possibly rocky,,1.87,4.16,2.76,5710.0,insolation error bars,,True,False,False
+Kepler-1649 b,Kepler-1649,False,0.0,fragile,1.0,0.0,0.0,0.0,measured radius,rocky,,1.017,1.03,2.208,3240.0,insolation error bars,,True,False,False
+Kepler-169 f,Kepler-169,False,0.0,fragile,0.0083,0.0,0.0,0.0,measured radius,not rocky,,2.58,7.18,2.439,4997.0,insolation error bars,,True,False,False
+Kepler-1996 c,Kepler-1996,False,0.0,fragile,0.0,0.7367,0.0,0.0,measured radius,not rocky,,2.81,8.3,1.38,4580.0,insolation error bars,,True,False,False
+Kepler-230 c,Kepler-230,False,0.0,fragile,0.4685,0.0,0.0,0.0,measured radius,not rocky,,2.04,4.82,2.976,5588.0,insolation error bars,,True,False,False
+Kepler-267 d,Kepler-267,False,0.0,fragile,0.0124,0.0,0.0,0.0,measured radius,not rocky,,2.27,5.77,2.647,4258.0,insolation error bars,,True,False,False
+Kepler-309 c,Kepler-309,False,0.0,fragile,0.0022,0.0,0.0,0.0,measured radius,not rocky,,2.51,6.85,2.142,4713.0,insolation error bars,,True,False,False
+Kepler-344 c,Kepler-344,False,0.0,fragile,0.2367,0.0,0.0,0.0,measured radius,not rocky,,2.95,9.01,2.673,5774.0,insolation error bars,,True,False,False
+Kepler-52 d,Kepler-52,False,0.0,fragile,0.5959,0.0,0.0,0.0,measured radius,possibly rocky,,1.95,88.8775,2.945,4263.0,insolation error bars,,True,False,False
+Kepler-549 c,Kepler-549,False,0.0,fragile,0.0547,0.0,0.0,0.0,measured radius,not rocky,,2.93,8.91,2.51,5360.0,insolation error bars,,True,False,False
+Kepler-560 b,Kepler-560,False,0.0,fragile,0.9991,0.0,0.0,0.0,measured radius,possibly rocky,,1.72,3.61,2.4963365187467303,3556.0,insolation error bars,,True,False,False
+Kepler-69 c,Kepler-69,False,0.0,fragile,0.8008,0.0,0.0,0.0,measured radius,possibly rocky,,1.71,3.57,2.7137261220551117,5638.0,insolation error bars,,True,False,False
+Kepler-985 b,Kepler-985,False,0.0,fragile,0.0,0.0002,0.0,0.0,measured radius,not rocky,,2.98,9.17,2.4,5434.0,insolation error bars,,True,False,False
+Kepler-991 b,Kepler-991,False,0.0,fragile,0.0,1.0,0.0,0.0,measured radius,not rocky,,2.54,6.99,1.371,4392.0,insolation error bars,,True,False,False
+L 98-59 e,L 98-59,False,0.0,fragile,1.0,0.0,0.0,0.0,mass only,possibly rocky,minimum,1.49,2.82,2.4001728186646396,3415.0,insolation error bars,,True,False,False
+LP 791-18 c,LP 791-18,False,0.0,fragile,0.0,0.0,0.0,0.0,measured radius,not rocky,,2.488,7.16,2.637000013185,2960.0,insolation error bars,,True,False,False
+LTT 3780 c,LTT 3780,False,0.0,fragile,0.0002,0.0001,0.0,0.0,measured radius,not rocky,,2.39,8.04,2.7607952235530693,3358.0,insolation error bars,,True,False,False
+TOI-1224 c,TOI-1224,False,0.0,fragile,0.0,0.2029,0.0,0.0,measured radius,not rocky,,2.884,8.67,1.9952,3326.0,"insolation, default error",insolation,True,False,False
+TOI-1266 c,TOI-1266,False,0.0,fragile,0.5768,0.0,0.0,0.0,measured radius,possibly rocky,,1.98,3.17,2.42,3563.0,insolation error bars,,True,False,False
+TOI-1468 c,TOI-1468,False,0.0,fragile,0.0845,0.0,0.0,0.0,measured radius,not rocky,,2.126,4.1,2.143244379441354,3376.0,insolation error bars,,True,False,False
+TOI-178 f,TOI-178,False,0.0,fragile,0.0,1.0,0.0,0.0,measured radius,not rocky,,2.417,5.63,0.6071000614688843,4316.0,luminosity and orbit,,True,False,False
+TOI-2093 c,TOI-2093,False,0.0,fragile,0.0068,0.0,0.0,0.0,measured radius,not rocky,,2.3,15.8,3.0647,4426.0,luminosity and orbit,,True,False,False
+TOI-5799 c,TOI-5799,False,0.0,fragile,0.9857,0.0,0.0,0.0,measured radius,possibly rocky,,1.76,3.75,2.4202,3452.0,luminosity and orbit,,True,False,False
+TOI-700 c,TOI-700,False,0.0,fragile,0.0,0.0001,0.0,0.0,measured radius,not rocky,,2.535,6.96,2.6414386551282676,3459.0,insolation error bars,,True,False,False
+TOI-712 c,TOI-712,False,0.0,fragile,0.0,0.0,0.0,0.0,measured radius,not rocky,,2.701,7.76,3.092271288972001,4622.0,insolation error bars,,True,False,False
+TOI-712 d,TOI-712,False,0.0,fragile,0.0,0.3329,0.0,0.0,measured radius,not rocky,,2.474,6.68,1.60428031496624,4622.0,insolation error bars,,True,False,False
+TRAPPIST-1 c,TRAPPIST-1,False,0.0,fragile,1.0,0.0,0.0,0.0,measured radius,rocky,,1.097,1.308,2.2140473496801216,2566.0,insolation error bars,,True,False,False
+TRAPPIST-1 h,TRAPPIST-1,False,0.0,fragile,1.0,0.0,0.0,0.0,measured radius,rocky,,0.755,0.326,0.1440023147766133,2566.0,insolation error bars,,True,False,False
+Teegarden's Star d,Teegarden's Star,False,0.0,fragile,1.0,0.0,0.0,0.0,mass only,possibly rocky,minimum,0.954,0.82,0.12029508488083704,3034.0,insolation error bars,,True,False,False
+YZ Cet d,YZ Cet,False,0.0,fragile,1.0,0.0,0.0,0.0,mass only,possibly rocky,minimum,1.03,1.09,2.7066394098188336,3151.0,insolation error bars,,True,False,False

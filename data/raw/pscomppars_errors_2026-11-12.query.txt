@@ -1,0 +1,5 @@
+Downloaded: 2026-11-12T19:51:08
+Endpoint: https://exoplanetarchive.ipac.caltech.edu/TAP/sync
+Format: csv
+Query:
+SELECT pl_name, pl_rade, pl_radeerr1, pl_radeerr2, pl_radelim, pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmasselim, pl_bmassprov, pl_insol, pl_insolerr1, pl_insolerr2, pl_insollim, pl_orbsmax, pl_orbsmaxerr1, pl_orbsmaxerr2, pl_orbsmaxlim, pl_orbeccen, st_teff, st_tefferr1, st_tefferr2, st_tefflim, st_lum, st_lumerr1, st_lumerr2, st_lumlim, st_rad, st_raderr1, st_raderr2, st_radlim FROM pscomppars
