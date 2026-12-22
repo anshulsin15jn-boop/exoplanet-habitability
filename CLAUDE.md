@@ -16,6 +16,8 @@ jupyter nbconvert --to notebook --execute notebooks/exoplanet_habitability.ipynb
 
 After a notebook change, also run it in a second environment, `.venv-pandas2`, built with `pip install -r requirements.txt "pandas>=2.0,<3"`. CI runs only the tests on both versions, not the notebook.
 
+Running the notebook also rewrites tracked CSVs and figures. Check `git status` afterward, and don't commit those changes unless the results were meant to change.
+
 ## Science rules that are easy to break
 
 - A mass with `pl_bmassprov == "M-R relationship"` was computed from the radius. Never use it to support or change a rocky label.
